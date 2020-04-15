@@ -4,7 +4,7 @@ Voor dat de meeting plaats vindt in de virtual classroom zoals de eerste meeting
 
 Ik heb tijdens de test een link gestuurd naar Marie van de prototype zodat Marie het kan testen. Daarnaast heeft Marie me gevraagd om mij  scherm ook te delen zodat andere ook mee kunnen kijken en dat heb ik gedaan.
 
-screenshot hier van de prototype
+<img width="1280" alt="Screenshot 2020-04-15 at 17 12 32" src="https://user-images.githubusercontent.com/45425087/79354253-71aab680-7f3c-11ea-86c1-29c43b453213.png">
 
 De vragen die ik gesteld heb zijn de volgende:
 
