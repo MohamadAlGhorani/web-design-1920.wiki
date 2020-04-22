@@ -1,11 +1,11 @@
-Voor dat deze meeting is begonnen heb ik eigenlijk voor de test alles voorbereid zoals de laatste versie van de prototype met de verwerkingen van de vorige feedback en een paar vragen zodat ik die aan Marie kan vragen.
+Voordat deze meeting is begonnen heb ik eigenlijk voor de test alles voorbereid zoals de laatste versie van de prototype met de verwerkingen van de vorige feedback en een paar vragen zodat ik die aan Marie kan stellen.
 
 ### De vragen zijn de volgende:
 Weet je wie aan de praten is?
 - Marie zegt dat het nu duidelijk is wie aan het praten is. Ik heb deze probleem opgelost met het veranderen van de timing van het verschijnen van de punten boven de foto's van de gast en de interviewer.
 
 Wat vind je van de mobiele versie?
-- Ze vindt de mobiele versie wel mooi en ze is blij ermee.
+- Ze vindt de mobiele versie mooi en ze was blij ermee.
 
 Toen de test is begonnen heb ik eerst mijn concept weer uitgelegd aan haar en dan heb ik verteld wat ik graag van deze test wel halen en de vragen die ik al had.
 
